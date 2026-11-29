@@ -102,28 +102,6 @@ URL:https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026
  /
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Noibat Spotlight Hour
-DTSTART:20261126T180000
-DTEND:20261126T190000
-DTSTAMP:20260101T000000Z
-UID:pokemonspotlighthour2026-11-26@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
- events/pokemonspotlighthour2026-11-26/
-URL:https://leekduck.com/events/pokemonspotlighthour2026-11-26/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Clefable Super Mega Raid Day
-DTSTART:20261128T140000
-DTEND:20261128T170000
-DTSTAMP:20260101T000000Z
-UID:clefable-super-mega-raid-day-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Raid Day\n\n📄 Details: https://leekduck.com/events/clefable
- -super-mega-raid-day-2026/
-URL:https://leekduck.com/events/clefable-super-mega-raid-day-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dynamax Cryogonal during Max Monday
 DTSTART:20261130T060000
 DTEND:20261130T210000
@@ -163,9 +141,11 @@ DTEND:20261207T200000
 DTSTAMP:20260101T000000Z
 UID:tropical-paradise-2026@pogo-event-calendar
 SEQUENCE:0
-DESCRIPTION:Event\n\n📄 Details: https://leekduck.com/events/tropical-pa
- radise-2026/
-URL:https://leekduck.com/events/tropical-paradise-2026/
+DESCRIPTION:📱 Infographic: https://discord.com/channels/772532010555670
+ 530/1173052217050267679/1576579797939650580\n\nEvent\n\n📄 Details: http
+ s://leekduck.com/events/tropical-paradise-2026/
+URL:https://discord.com/channels/772532010555670530/1173052217050267679/15
+ 76579797939650580
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Great League: Mega Edition\, Ultra League: Mega Edition\, and Mast
@@ -246,9 +226,11 @@ DTEND:20261205T170000
 DTSTAMP:20260101T000000Z
 UID:gigantamax-inteleon-max-battle-day-2026@pogo-event-calendar
 SEQUENCE:0
-DESCRIPTION:Max Battles\n\n📄 Details: https://leekduck.com/events/gigan
- tamax-inteleon-max-battle-day-2026/
-URL:https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/
+DESCRIPTION:📱 Infographic: https://discord.com/channels/772532010555670
+ 530/1173052217050267679/1576580327416144056\n\nMax Battles\n\n📄 Details
+ : https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/
+URL:https://discord.com/channels/772532010555670530/1173052217050267679/15
+ 76580327416144056
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dynamax Deino during Max Monday
@@ -268,9 +250,11 @@ DTEND:20261214T200000
 DTSTAMP:20260101T000000Z
 UID:pokemon-champions-celebration-event-2026@pogo-event-calendar
 SEQUENCE:0
-DESCRIPTION:Event\n\n📄 Details: https://leekduck.com/events/pokemon-cha
- mpions-celebration-event-2026/
-URL:https://leekduck.com/events/pokemon-champions-celebration-event-2026/
+DESCRIPTION:📱 Infographic: https://discord.com/channels/772532010555670
+ 530/1173052217050267679/1576579844538503178\n\nEvent\n\n📄 Details: http
+ s://leekduck.com/events/pokemon-champions-celebration-event-2026/
+URL:https://discord.com/channels/772532010555670530/1173052217050267679/15
+ 76579844538503178
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Great League: Mega Edition and Mountain Cup: Great League Edition 
