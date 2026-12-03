@@ -5,17 +5,6 @@ X-WR-CALNAME:Pokémon GO
 REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
-SUMMARY:Twilight Trails
-DTSTART:20260908T100000
-DTEND:20261201T100000
-DTSTAMP:20260101T000000Z
-UID:season-24-twilight-trails@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Season\n\n📄 Details: https://leekduck.com/events/season-24-
- twilight-trails/
-URL:https://leekduck.com/events/season-24-twilight-trails/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:adidas × Pokémon Timed Research
 DTSTART:20260925T100000
 DTEND:20270115T200000
@@ -25,17 +14,6 @@ SEQUENCE:0
 DESCRIPTION:Research\n\n📄 Details: https://leekduck.com/events/pokemon-
  x-adidas-2026/
 URL:https://leekduck.com/events/pokemon-x-adidas-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GO Pass: November
-DTSTART:20261103T100000
-DTEND:20261201T100000
-DTSTAMP:20260101T000000Z
-UID:go-pass-november-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:GO Pass\n\n📄 Details: https://leekduck.com/events/go-pass-n
- ovember-2026/
-URL:https://leekduck.com/events/go-pass-november-2026/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Shadow Tornadus (Incarnate Forme) in Shadow Raids
