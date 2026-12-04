@@ -16,19 +16,6 @@ DESCRIPTION:Research\n\n📄 Details: https://leekduck.com/events/pokemon-
 URL:https://leekduck.com/events/pokemon-x-adidas-2026/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Shadow Tornadus (Incarnate Forme) in Shadow Raids
-DTSTART:20261116T060000
-DTEND:20261201T220000
-DTSTAMP:20260101T000000Z
-UID:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026@pogo-
- event-calendar
-SEQUENCE:0
-DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/shad
- ow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/
-URL:https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-
- raids-november-16-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Pokémon GO and Duolingo Timed Research
 DTSTART:20261117T100000
 DTEND:20261231T235900
@@ -38,33 +25,6 @@ SEQUENCE:0
 DESCRIPTION:Timed Research\n\n📄 Details: https://leekduck.com/events/du
  olingo-timed-research-2026/
 URL:https://leekduck.com/events/duolingo-timed-research-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Deoxys (Normal\, Defense\, Attack\, and Speed Formes) in 5-star Ra
- id Battles
-DTSTART:20261125T060000
-DTEND:20261201T220000
-DTSTAMP:20260101T000000Z
-UID:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-novem
- ber-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/deox
- ys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026
- /
-URL:https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-
- in-5-star-raid-battles-november-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mega Metagross in Mega Raids
-DTSTART:20261125T060000
-DTEND:20261201T220000
-DTSTAMP:20260101T000000Z
-UID:mega-metagross-in-mega-raids-november-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
- -metagross-in-mega-raids-november-2026/
-URL:https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026
- /
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GO Pass: December
@@ -150,17 +110,6 @@ DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/shad
  ow-dialga-in-shadow-raids-december-2026/
 URL:https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-202
  6/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Regidrago Raid Hour
-DTSTART:20261202T180000
-DTEND:20261202T190000
-DTSTAMP:20260101T000000Z
-UID:raidhour20261202@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Raid Hour\n\n📄 Details: https://leekduck.com/events/raidhou
- r20261202/
-URL:https://leekduck.com/events/raidhour20261202/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wimpod Spotlight Hour
@@ -786,8 +735,8 @@ URL:https://leekduck.com/events/gbl-daydream-destinations_master-league-me
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pokémon GO Tour: Alola - Kaohsiung 2027
-DTSTART:20270218T160000Z
-DTEND:20270221T155959Z
+DTSTART:20270219T010000Z
+DTEND:20270221T090000Z
 DTSTAMP:20260101T000000Z
 UID:pokemon-go-tour-alola-kaohsiung-2027@pogo-event-calendar
 SEQUENCE:0
@@ -796,15 +745,39 @@ DESCRIPTION:Pokémon GO Tour\n\n📄 Details: https://leekduck.com/events/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
+DTSTART:20270219T090000Z
+DTEND:20270221T110000Z
+DTSTAMP:20260101T000000Z
+UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Pokémon GO Tour\n\n📄 Details: https://leekduck.com/events/
+ ultra-night-pokemon-go-tour-alola-kaohsiung-2027/
+URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiun
+ g-2027/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pokémon GO Tour: Alola - Los Angeles 2027
-DTSTART:20270219T080000Z
-DTEND:20270222T075959Z
+DTSTART:20270219T170000Z
+DTEND:20270222T010000Z
 DTSTAMP:20260101T000000Z
 UID:pokemon-go-tour-alola-los-angeles-2027@pogo-event-calendar
 SEQUENCE:0
 DESCRIPTION:Pokémon GO Tour\n\n📄 Details: https://leekduck.com/events/
  pokemon-go-tour-alola-los-angeles-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
+DTSTART:20270220T020000Z
+DTEND:20270222T040000Z
+DTSTAMP:20260101T000000Z
+UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Pokémon GO Tour\n\n📄 Details: https://leekduck.com/events/
+ ultra-night-pokemon-go-tour-alola-los-angeles-2027/
+URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-ange
+ les-2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Great League: Mega Edition\, Ultra League: Mega Edition\, Master L
@@ -826,8 +799,8 @@ URL:https://leekduck.com/events/gbl-daydream-destinations_great-league-meg
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pokémon GO Tour: Alola - Global 2027
-DTSTART:20270227T000000
-DTEND:20270228T235959
+DTSTART:20270227T100000
+DTEND:20270228T180000
 DTSTAMP:20260101T000000Z
 UID:pokemon-go-tour-alola-global-2027@pogo-event-calendar
 SEQUENCE:0
