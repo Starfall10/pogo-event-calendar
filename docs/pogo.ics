@@ -112,17 +112,6 @@ URL:https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-202
  6/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wimpod Spotlight Hour
-DTSTART:20261203T180000
-DTEND:20261203T190000
-DTSTAMP:20260101T000000Z
-UID:pokemonspotlighthour2026-12-03@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
- events/pokemonspotlighthour2026-12-03/
-URL:https://leekduck.com/events/pokemonspotlighthour2026-12-03/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Gigantamax Inteleon Max Battle Day
 DTSTART:20261205T140000
 DTEND:20261205T170000
