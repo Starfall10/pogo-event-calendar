@@ -61,19 +61,6 @@ URL:https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-202
  6/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pokémon Champions Celebration Event 2026
-DTSTART:20261208T100000
-DTEND:20261214T200000
-DTSTAMP:20260101T000000Z
-UID:pokemon-champions-celebration-event-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:📱 Infographic: https://discord.com/channels/772532010555670
- 530/1173052217050267679/1576579844538503178\n\nEvent\n\n📄 Details: http
- s://leekduck.com/events/pokemon-champions-celebration-event-2026/
-URL:https://discord.com/channels/772532010555670530/1173052217050267679/15
- 76579844538503178
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Great League: Mega Edition and Mountain Cup: Great League Edition 
  | Daydream Destinations
 DTSTART:20261208T210000Z
@@ -107,10 +94,12 @@ DTSTAMP:20260101T000000Z
 UID:pokemon-champions-celebration-5-star-raid-battles-december-2026@pogo-e
  vent-calendar
 SEQUENCE:0
-DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/poke
- mon-champions-celebration-5-star-raid-battles-december-2026/
-URL:https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-
- battles-december-2026/
+DESCRIPTION:📱 Infographic: https://discord.com/channels/772532010555670
+ 530/1173052217050267679/1576579844538503178\n\nRaid Battles\n\n📄 Detail
+ s: https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-b
+ attles-december-2026/
+URL:https://discord.com/channels/772532010555670530/1173052217050267679/15
+ 76579844538503178
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Minior Showers: Geminids 2026
@@ -122,17 +111,6 @@ SEQUENCE:0
 DESCRIPTION:Event\n\n📄 Details: https://leekduck.com/events/minior-show
  ers-geminids-2026/
 URL:https://leekduck.com/events/minior-showers-geminids-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dynamax Eevee during Max Monday
-DTSTART:20261214T060000
-DTEND:20261214T210000
-DTSTAMP:20260101T000000Z
-UID:max-mondays-2026-12-14@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Max Mondays\n\n📄 Details: https://leekduck.com/events/max-m
- ondays-2026-12-14/
-URL:https://leekduck.com/events/max-mondays-2026-12-14/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Choose Your Path: Daydream Destinations (December 15\, 2026)
@@ -410,6 +388,28 @@ DESCRIPTION:Community Day\n\n📄 Details: https://leekduck.com/events/jan
 URL:https://leekduck.com/events/january-communitydayclassic2027/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Dynamax Roggenrola during Max Monday
+DTSTART:20270104T060000
+DTEND:20270104T210000
+DTSTAMP:20260101T000000Z
+UID:max-mondays-2027-01-04@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Max Mondays\n\n📄 Details: https://leekduck.com/events/max-m
+ ondays-2027-01-04/
+URL:https://leekduck.com/events/max-mondays-2027-01-04/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Winter Marathon: Warming Up
+DTSTART:20270105T100000
+DTEND:20270111T200000
+DTSTAMP:20260101T000000Z
+UID:winter-marathon-warming-up-2027@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Event\n\n📄 Details: https://leekduck.com/events/winter-mara
+ thon-warming-up-2027/
+URL:https://leekduck.com/events/winter-marathon-warming-up-2027/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Great League: Mega Edition and Fighting Cup: Great League Edition 
  | Daydream Destinations
 DTSTART:20270105T210000Z
@@ -425,6 +425,51 @@ URL:https://leekduck.com/events/gbl-daydream-destinations_great-league-meg
  a-edition_fighting-cup-great-league-edition/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Mega Latios in Mega Raids
+DTSTART:20270106T060000
+DTEND:20270112T220000
+DTSTAMP:20260101T000000Z
+UID:mega-latios-in-mega-raids-january-2027@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
+ -latios-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shadow Palkia in Shadow Raids
+DTSTART:20270106T060000
+DTEND:20270202T220000
+DTSTAMP:20260101T000000Z
+UID:shadow-palkia-in-shadow-raids-january-2027@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/shad
+ ow-palkia-in-shadow-raids-january-2027/
+URL:https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mega Latios Raid Hour
+DTSTART:20270106T180000
+DTEND:20270106T190000
+DTSTAMP:20260101T000000Z
+UID:raidhour20270106@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Raid Hour\n\n📄 Details: https://leekduck.com/events/raidhou
+ r20270106/
+URL:https://leekduck.com/events/raidhour20270106/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Machop Spotlight Hour
+DTSTART:20270107T180000
+DTEND:20270107T190000
+DTSTAMP:20260101T000000Z
+UID:pokemonspotlighthour2027-01-07@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
+ events/pokemonspotlighthour2027-01-07/
+URL:https://leekduck.com/events/pokemonspotlighthour2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Super Mega Raid Day
 DTSTART:20270109T140000
 DTEND:20270109T170000
@@ -434,6 +479,17 @@ SEQUENCE:0
 DESCRIPTION:Raid Day\n\n📄 Details: https://leekduck.com/events/super-me
  ga-raid-day-january-2027/
 URL:https://leekduck.com/events/super-mega-raid-day-january-2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dynamax Slowpoke during Max Monday
+DTSTART:20270111T060000
+DTEND:20270111T210000
+DTSTAMP:20260101T000000Z
+UID:max-mondays-2027-01-11@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Max Mondays\n\n📄 Details: https://leekduck.com/events/max-m
+ ondays-2027-01-11/
+URL:https://leekduck.com/events/max-mondays-2027-01-11/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Choose Your Path: Daydream Destinations (January 12\, 2027)
@@ -463,6 +519,39 @@ URL:https://leekduck.com/events/gbl-daydream-destinations_ultra-league-meg
  a-edition_jungle-cup-great-league-edition/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Mega Latias in Mega Raids
+DTSTART:20270113T060000
+DTEND:20270119T220000
+DTSTAMP:20260101T000000Z
+UID:mega-latias-in-mega-raids-january-2027@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
+ -latias-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mega Latias Raid Hour
+DTSTART:20270113T180000
+DTEND:20270113T190000
+DTSTAMP:20260101T000000Z
+UID:raidhour20270113@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Raid Hour\n\n📄 Details: https://leekduck.com/events/raidhou
+ r20270113/
+URL:https://leekduck.com/events/raidhour20270113/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shroomish Spotlight Hour
+DTSTART:20270114T180000
+DTEND:20270114T190000
+DTSTAMP:20260101T000000Z
+UID:pokemonspotlighthour2027-01-14@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
+ events/pokemonspotlighthour2027-01-14/
+URL:https://leekduck.com/events/pokemonspotlighthour2027-01-14/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:January Community Day
 DTSTART:20270116T140000
 DTEND:20270116T170000
@@ -472,6 +561,28 @@ SEQUENCE:0
 DESCRIPTION:Community Day\n\n📄 Details: https://leekduck.com/events/jan
  uary-communityday2027/
 URL:https://leekduck.com/events/january-communityday2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dynamax Mareanie during Max Monday
+DTSTART:20270118T060000
+DTEND:20270118T210000
+DTSTAMP:20260101T000000Z
+UID:max-mondays-2027-01-18@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Max Mondays\n\n📄 Details: https://leekduck.com/events/max-m
+ ondays-2027-01-18/
+URL:https://leekduck.com/events/max-mondays-2027-01-18/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gone Fishing
+DTSTART:20270119T100000
+DTEND:20270125T200000
+DTSTAMP:20260101T000000Z
+UID:gone-fishing-2027@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Event\n\n📄 Details: https://leekduck.com/events/gone-fishin
+ g-2027/
+URL:https://leekduck.com/events/gone-fishing-2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Master League: Mega Edition and Master League | Daydream Destinati
@@ -488,6 +599,52 @@ URL:https://leekduck.com/events/gbl-daydream-destinations_master-league-me
  ga-edition_master-league/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Mega Mawile in Mega Raids
+DTSTART:20270120T060000
+DTEND:20270126T220000
+DTSTAMP:20260101T000000Z
+UID:mega-mawile-in-mega-raids-january-2027@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
+ -mawile-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Raikou\, Entei\, and Suicune in 5-star Raid Battles
+DTSTART:20270120T060000
+DTEND:20270126T220000
+DTSTAMP:20260101T000000Z
+UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027@pogo-event-ca
+ lendar
+SEQUENCE:0
+DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/raik
+ ou-entei-suicune-in-5-star-raid-battles-january-2027/
+URL:https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battle
+ s-january-2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Raikou\, Entei\, and Suicune Raid Hour
+DTSTART:20270120T180000
+DTEND:20270120T190000
+DTSTAMP:20260101T000000Z
+UID:raidhour20270120@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Raid Hour\n\n📄 Details: https://leekduck.com/events/raidhou
+ r20270120/
+URL:https://leekduck.com/events/raidhour20270120/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Goldeen\, Remoraid\, and Finneon Spotlight Hour
+DTSTART:20270121T180000
+DTEND:20270121T190000
+DTSTAMP:20260101T000000Z
+UID:pokemonspotlighthour2027-01-21@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
+ events/pokemonspotlighthour2027-01-21/
+URL:https://leekduck.com/events/pokemonspotlighthour2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Max Battle Day
 DTSTART:20270123T140000
 DTEND:20270123T170000
@@ -497,6 +654,17 @@ SEQUENCE:0
 DESCRIPTION:Max Battles\n\n📄 Details: https://leekduck.com/events/max-b
  attle-day-january-2027/
 URL:https://leekduck.com/events/max-battle-day-january-2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dynamax Trapinch during Max Monday
+DTSTART:20270125T060000
+DTEND:20270125T210000
+DTSTAMP:20260101T000000Z
+UID:max-mondays-2027-01-25@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Max Mondays\n\n📄 Details: https://leekduck.com/events/max-m
+ ondays-2027-01-25/
+URL:https://leekduck.com/events/max-mondays-2027-01-25/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Choose Your Path: Daydream Destinations (January 26\, 2027)
@@ -524,6 +692,51 @@ DESCRIPTION:GO Battle League\n\n📄 Details: https://leekduck.com/events/
  ion_master-league-mega-edition-split-3/
 URL:https://leekduck.com/events/gbl-daydream-destinations_great-league-meg
  a-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mega Steelix in Mega Raids
+DTSTART:20270127T060000
+DTEND:20270202T220000
+DTSTAMP:20260101T000000Z
+UID:mega-steelix-in-mega-raids-january-2027@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
+ -steelix-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Reshiram in 5-star Raid Battles
+DTSTART:20270127T060000
+DTEND:20270202T220000
+DTSTAMP:20260101T000000Z
+UID:reshiram-in-5-star-raid-battles-january-2027@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/resh
+ iram-in-5-star-raid-battles-january-2027/
+URL:https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-20
+ 27/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Reshiram Raid Hour
+DTSTART:20270127T180000
+DTEND:20270127T190000
+DTSTAMP:20260101T000000Z
+UID:raidhour20270127@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Raid Hour\n\n📄 Details: https://leekduck.com/events/raidhou
+ r20270127/
+URL:https://leekduck.com/events/raidhour20270127/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stunky Spotlight Hour
+DTSTART:20270128T180000
+DTEND:20270128T190000
+DTSTAMP:20260101T000000Z
+UID:pokemonspotlighthour2027-01-28@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
+ events/pokemonspotlighthour2027-01-28/
+URL:https://leekduck.com/events/pokemonspotlighthour2027-01-28/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Super Mega Raid Day
