@@ -124,17 +124,6 @@ DESCRIPTION:Event\n\n📄 Details: https://leekduck.com/events/minior-show
 URL:https://leekduck.com/events/minior-showers-geminids-2026/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:December Community Day 2026
-DTSTART:20261212T140000
-DTEND:20261213T170000
-DTSTAMP:20260101T000000Z
-UID:december-communityday2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Community Day\n\n📄 Details: https://leekduck.com/events/dec
- ember-communityday2026/
-URL:https://leekduck.com/events/december-communityday2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dynamax Eevee during Max Monday
 DTSTART:20261214T060000
 DTEND:20261214T210000
@@ -410,7 +399,7 @@ DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
 URL:https://leekduck.com/events/pokemonspotlighthour2026-12-31/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:January Community Day Classic
+SUMMARY:Treecko Community Day Classic
 DTSTART:20270102T140000
 DTEND:20270102T170000
 DTSTAMP:20260101T000000Z
