@@ -125,6 +125,17 @@ URL:https://leekduck.com/events/choose-your-path-daydream-destinations-202
  6-12-15/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Earn XP Every Day
+DTSTART:20261215T100000
+DTEND:20270103T100000
+DTSTAMP:20260101T000000Z
+UID:earn-xp-every-day@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Timed Research\n\n📄 Details: https://leekduck.com/events/ea
+ rn-xp-every-day/
+URL:https://leekduck.com/events/earn-xp-every-day/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ultra League: Mega Edition and Holiday Cup: Great League Edition |
   Daydream Destinations
 DTSTART:20261215T210000Z
@@ -278,6 +289,17 @@ SEQUENCE:0
 DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
  events/pokemonspotlighthour2026-12-24/
 URL:https://leekduck.com/events/pokemonspotlighthour2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Holiday Gift Timed Research
+DTSTART:20261225T000000
+DTEND:20261228T200000
+DTSTAMP:20260101T000000Z
+UID:holiday-gift-timed-research@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Timed Research\n\n📄 Details: https://leekduck.com/events/ho
+ liday-gift-timed-research/
+URL:https://leekduck.com/events/holiday-gift-timed-research/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Chingling Hatch Day
@@ -552,7 +574,7 @@ DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-14/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:January Community Day
+SUMMARY:Charcadet Community Day
 DTSTART:20270116T140000
 DTEND:20270116T170000
 DTSTAMP:20260101T000000Z
