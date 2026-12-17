@@ -61,47 +61,6 @@ URL:https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-202
  6/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Great League: Mega Edition and Mountain Cup: Great League Edition 
- | Daydream Destinations
-DTSTART:20261208T210000Z
-DTEND:20261215T210000Z
-DTSTAMP:20260101T000000Z
-UID:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great
- -league-edition@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:GO Battle League\n\n📄 Details: https://leekduck.com/events/
- gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-lea
- gue-edition/
-URL:https://leekduck.com/events/gbl-daydream-destinations_great-league-meg
- a-edition_mountain-cup-great-league-edition/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mega Gengar in Mega Raids
-DTSTART:20261209T060000
-DTEND:20261215T220000
-DTSTAMP:20260101T000000Z
-UID:mega-gengar-in-mega-raids-december-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
- -gengar-in-mega-raids-december-2026/
-URL:https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pokémon Champions Celebration 5-star Raid Battles
-DTSTART:20261209T060000
-DTEND:20261215T220000
-DTSTAMP:20260101T000000Z
-UID:pokemon-champions-celebration-5-star-raid-battles-december-2026@pogo-e
- vent-calendar
-SEQUENCE:0
-DESCRIPTION:📱 Infographic: https://discord.com/channels/772532010555670
- 530/1173052217050267679/1576579844538503178\n\nRaid Battles\n\n📄 Detail
- s: https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-b
- attles-december-2026/
-URL:https://discord.com/channels/772532010555670530/1173052217050267679/15
- 76579844538503178
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Minior Showers: Geminids 2026
 DTSTART:20261211T170000
 DTEND:20261216T235900
