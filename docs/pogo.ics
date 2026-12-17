@@ -133,17 +133,6 @@ DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
 URL:https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ho-Oh Raid Hour
-DTSTART:20261216T180000
-DTEND:20261216T190000
-DTSTAMP:20260101T000000Z
-UID:raidhour20261216@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Raid Hour\n\n📄 Details: https://leekduck.com/events/raidhou
- r20261216/
-URL:https://leekduck.com/events/raidhour20261216/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Bergmite Spotlight Hour
 DTSTART:20261217T180000
 DTEND:20261217T190000
