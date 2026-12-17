@@ -61,17 +61,6 @@ URL:https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-202
  6/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Minior Showers: Geminids 2026
-DTSTART:20261211T170000
-DTEND:20261216T235900
-DTSTAMP:20260101T000000Z
-UID:minior-showers-geminids-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Event\n\n📄 Details: https://leekduck.com/events/minior-show
- ers-geminids-2026/
-URL:https://leekduck.com/events/minior-showers-geminids-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Choose Your Path: Daydream Destinations (December 15\, 2026)
 DTSTART:20261215T100000
 DTEND:20261221T200000
@@ -440,15 +429,15 @@ DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-07/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Super Mega Raid Day
+SUMMARY:Froslass Super Mega Raid Day
 DTSTART:20270109T140000
 DTEND:20270109T170000
 DTSTAMP:20260101T000000Z
-UID:super-mega-raid-day-january-2027@pogo-event-calendar
+UID:froslass-super-mega-raid-day-2027@pogo-event-calendar
 SEQUENCE:0
-DESCRIPTION:Raid Day\n\n📄 Details: https://leekduck.com/events/super-me
- ga-raid-day-january-2027/
-URL:https://leekduck.com/events/super-mega-raid-day-january-2027/
+DESCRIPTION:Raid Day\n\n📄 Details: https://leekduck.com/events/froslass
+ -super-mega-raid-day-2027/
+URL:https://leekduck.com/events/froslass-super-mega-raid-day-2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dynamax Slowpoke during Max Monday
