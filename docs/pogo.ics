@@ -16,17 +16,6 @@ DESCRIPTION:Research\n\n📄 Details: https://leekduck.com/events/pokemon-
 URL:https://leekduck.com/events/pokemon-x-adidas-2026/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pokémon GO and Duolingo Timed Research
-DTSTART:20261117T100000
-DTEND:20261231T235900
-DTSTAMP:20260101T000000Z
-UID:duolingo-timed-research-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Timed Research\n\n📄 Details: https://leekduck.com/events/du
- olingo-timed-research-2026/
-URL:https://leekduck.com/events/duolingo-timed-research-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:GO Pass: December
 DTSTART:20261201T100000
 DTEND:20270105T100000
@@ -520,6 +509,17 @@ SEQUENCE:0
 DESCRIPTION:Community Day\n\n📄 Details: https://leekduck.com/events/jan
  uary-communityday2027/
 URL:https://leekduck.com/events/january-communityday2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Makeup] Gigantamax Inteleon Max Battle Day
+DTSTART:20270117T140000
+DTEND:20270117T170000
+DTSTAMP:20260101T000000Z
+UID:gigantamax-inteleon-max-battle-day-makeup@pogo-event-calendar
+SEQUENCE:0
+DESCRIPTION:Max Battles\n\n📄 Details: https://leekduck.com/events/gigan
+ tamax-inteleon-max-battle-day-makeup/
+URL:https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dynamax Mareanie during Max Monday
