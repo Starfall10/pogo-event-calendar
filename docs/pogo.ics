@@ -591,15 +591,15 @@ DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-21/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Max Battle Day
+SUMMARY:Gigantamax Toxtricity Max Battle Day
 DTSTART:20270123T140000
 DTEND:20270123T170000
 DTSTAMP:20260101T000000Z
-UID:max-battle-day-january-2027@pogo-event-calendar
+UID:gigantamax-toxtricity-max-battle-day-2027@pogo-event-calendar
 SEQUENCE:0
-DESCRIPTION:Max Battles\n\n📄 Details: https://leekduck.com/events/max-b
- attle-day-january-2027/
-URL:https://leekduck.com/events/max-battle-day-january-2027/
+DESCRIPTION:Max Battles\n\n📄 Details: https://leekduck.com/events/gigan
+ tamax-toxtricity-max-battle-day-2027/
+URL:https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dynamax Trapinch during Max Monday
