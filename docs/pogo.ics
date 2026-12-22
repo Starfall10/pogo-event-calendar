@@ -99,17 +99,6 @@ DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
 URL:https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Dynamax Alolan Sandshrew during Max Monday
-DTSTART:20261221T060000
-DTEND:20261221T210000
-DTSTAMP:20260101T000000Z
-UID:max-mondays-2026-12-21@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Max Mondays\n\n📄 Details: https://leekduck.com/events/max-m
- ondays-2026-12-21/
-URL:https://leekduck.com/events/max-mondays-2026-12-21/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Winter Holiday 2026
 DTSTART:20261222T100000
 DTEND:20261228T200000
