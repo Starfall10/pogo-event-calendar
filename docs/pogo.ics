@@ -110,17 +110,6 @@ DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
 URL:https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Delibird Spotlight Hour
-DTSTART:20261224T180000
-DTEND:20261224T190000
-DTSTAMP:20260101T000000Z
-UID:pokemonspotlighthour2026-12-24@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
- events/pokemonspotlighthour2026-12-24/
-URL:https://leekduck.com/events/pokemonspotlighthour2026-12-24/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Holiday Gift Timed Research
 DTSTART:20261225T000000
 DTEND:20261228T200000
