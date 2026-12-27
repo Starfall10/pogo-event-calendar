@@ -121,17 +121,6 @@ DESCRIPTION:Timed Research\n\n📄 Details: https://leekduck.com/events/ho
 URL:https://leekduck.com/events/holiday-gift-timed-research/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Chingling Hatch Day
-DTSTART:20261226T110000
-DTEND:20261226T170000
-DTSTAMP:20260101T000000Z
-UID:chingling-hatch-day-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Event\n\n📄 Details: https://leekduck.com/events/chingling-h
- atch-day-2026/
-URL:https://leekduck.com/events/chingling-hatch-day-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dynamax Magikarp during Max Monday
 DTSTART:20261228T060000
 DTEND:20261228T210000
