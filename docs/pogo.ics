@@ -61,17 +61,6 @@ DESCRIPTION:Timed Research\n\n📄 Details: https://leekduck.com/events/ea
 URL:https://leekduck.com/events/earn-xp-every-day/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Winter Holiday 2026
-DTSTART:20261222T100000
-DTEND:20261228T200000
-DTSTAMP:20260101T000000Z
-UID:winter-holiday-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Event\n\n📄 Details: https://leekduck.com/events/winter-holi
- day-2026/
-URL:https://leekduck.com/events/winter-holiday-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Master League: Mega Edition and Holiday Cup: Great League Edition 
  | Daydream Destinations
 DTSTART:20261222T210000Z
@@ -108,28 +97,6 @@ SEQUENCE:0
 DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
  -glalie-in-mega-raids-december-2026/
 URL:https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Holiday Gift Timed Research
-DTSTART:20261225T000000
-DTEND:20261228T200000
-DTSTAMP:20260101T000000Z
-UID:holiday-gift-timed-research@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Timed Research\n\n📄 Details: https://leekduck.com/events/ho
- liday-gift-timed-research/
-URL:https://leekduck.com/events/holiday-gift-timed-research/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dynamax Magikarp during Max Monday
-DTSTART:20261228T060000
-DTEND:20261228T210000
-DTSTAMP:20260101T000000Z
-UID:max-mondays-2026-12-28@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Max Mondays\n\n📄 Details: https://leekduck.com/events/max-m
- ondays-2026-12-28/
-URL:https://leekduck.com/events/max-mondays-2026-12-28/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:New Year's 2027
