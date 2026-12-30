@@ -61,21 +61,6 @@ DESCRIPTION:Timed Research\n\n📄 Details: https://leekduck.com/events/ea
 URL:https://leekduck.com/events/earn-xp-every-day/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Master League: Mega Edition and Holiday Cup: Great League Edition 
- | Daydream Destinations
-DTSTART:20261222T210000Z
-DTEND:20261229T210000Z
-DTSTAMP:20260101T000000Z
-UID:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great
- -league-edition@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:GO Battle League\n\n📄 Details: https://leekduck.com/events/
- gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-lea
- gue-edition/
-URL:https://leekduck.com/events/gbl-daydream-destinations_master-league-me
- ga-edition_holiday-cup-great-league-edition/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lugia in 5-star Raid Battles
 DTSTART:20261223T060000
 DTEND:20261229T220000
