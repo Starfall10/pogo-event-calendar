@@ -61,29 +61,6 @@ DESCRIPTION:Timed Research\n\n📄 Details: https://leekduck.com/events/ea
 URL:https://leekduck.com/events/earn-xp-every-day/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lugia in 5-star Raid Battles
-DTSTART:20261223T060000
-DTEND:20261229T220000
-DTSTAMP:20260101T000000Z
-UID:lugia-in-5-star-raid-battles-december-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/lugi
- a-in-5-star-raid-battles-december-2026/
-URL:https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026
- /
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mega Glalie in Mega Raids
-DTSTART:20261223T060000
-DTEND:20261229T220000
-DTSTAMP:20260101T000000Z
-UID:mega-glalie-in-mega-raids-december-2026@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/mega
- -glalie-in-mega-raids-december-2026/
-URL:https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:New Year's 2027
 DTSTART:20261229T100000
 DTEND:20270104T200000
@@ -134,18 +111,6 @@ DESCRIPTION:Raid Battles\n\n📄 Details: https://leekduck.com/events/torn
  6/
 URL:https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes
  -in-5-star-raid-battles-december-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Landoru
- s (Therian Forme) Raid Hour
-DTSTART:20261230T180000
-DTEND:20261230T190000
-DTSTAMP:20260101T000000Z
-UID:raidhour20261230@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Raid Hour\n\n📄 Details: https://leekduck.com/events/raidhou
- r20261230/
-URL:https://leekduck.com/events/raidhour20261230/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Plusle and Minun Spotlight Hour
