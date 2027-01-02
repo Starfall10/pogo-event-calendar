@@ -113,17 +113,6 @@ URL:https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes
  -in-5-star-raid-battles-december-2026/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Plusle and Minun Spotlight Hour
-DTSTART:20261231T180000
-DTEND:20261231T190000
-DTSTAMP:20260101T000000Z
-UID:pokemonspotlighthour2026-12-31@pogo-event-calendar
-SEQUENCE:0
-DESCRIPTION:Pokémon Spotlight Hour\n\n📄 Details: https://leekduck.com/
- events/pokemonspotlighthour2026-12-31/
-URL:https://leekduck.com/events/pokemonspotlighthour2026-12-31/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Treecko Community Day Classic
 DTSTART:20270102T140000
 DTEND:20270102T170000
